@@ -10,7 +10,7 @@ from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain.chains import ConversationalRetrievalChain
 from langchain.memory import ConversationBufferMemory
-
+from langchain.chains import RetrievalQA
 from langchain_openai import ChatOpenAI
 from openai import OpenAI
 
