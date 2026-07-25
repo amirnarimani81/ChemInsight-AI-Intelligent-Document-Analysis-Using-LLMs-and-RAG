@@ -4,7 +4,7 @@ import PyPDF2
 import docx
 
 from dotenv import load_dotenv
-
+from langchain.memory import ConversationBufferMemory
 from openai import OpenAI
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import FAISS
