@@ -1,0 +1,15 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+sentence-transformers
+pypdf2
+python-docx
+openai
+tiktoken
+python-dotenv
+pandas
+numpy
+PyPDF2
+requests
