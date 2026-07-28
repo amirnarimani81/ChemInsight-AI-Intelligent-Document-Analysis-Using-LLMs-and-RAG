@@ -8,11 +8,17 @@
 An LLM-Powered Scientific Document Intelligence Assistant for Knowledge Retrieval, Analysis, and AI-Based Reasoning
 </h2>
 
-<br>
+<p align="center">
+  <a href="https://youtu.be/i90PSh_6ALE" target="_blank">
+    <img src="images/streamlit_dashboard.gif"
+         width="850"
+         alt="Watch the End-to-End Project Demonstration">
+  </a>
+</p>
 
-<img src="images/streamlit_dashboard.gif" width="850" alt="ChemInsight AI Dashboard Demo">
-
-<br>
+<p align="center">
+<b>▶ Click the GIF to watch the full demonstration on YouTube</b>
+</p>
 
 <i>
 ▶️ AI Document Intelligence Assistant in Action
