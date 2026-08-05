@@ -32,6 +32,38 @@ client = OpenAI(
 st.set_page_config(page_title="ChemInsight AI", layout="wide")
 st.title(" ChemInsight AI")
 
+st.divider()
+st.subheader("RAG System Features")
+
+rag_features = """
+RAG (Retrieval-Augmented Generation) combines document retrieval with LLM generation for accurate responses.
+
+### KEY FEATURES
+    • Multi-format Document Processing: Ingests PDF, DOCX, TXT files
+    • Document Preprocessing: Cleans extracted text
+    • Token-based Text Chunking: Splits documents with overlap for context
+    • Embedding Generation: Creates vector embeddings for similarity search
+    • FAISS Vector Database: Enables fast semantic retrieval
+    • Persistent Vector Storage: Saves database to disk
+    • Caching Mechanism: Prevents redundant processing
+    • Semantic Retrieval: Finds relevant chunks by meaning
+    • Prompt Engineering: Generates grounded responses
+    • Conversation Memory: Maintains chat history
+    • Scalable Knowledge Base: Indexes new documents without retraining
+
+### HOW IT WORKS
+    Upload → Process → Chunk → Embed → Store → Retrieve → Generate
+"""
+
+st.markdown(rag_features)
+
+st.download_button(
+    label="Download RAG System Features",
+    data=rag_features,
+    file_name="RAG_System_Features.txt",
+    mime="text/plain")
+
+
 
 # Session memory
 if "memory" not in st.session_state:
