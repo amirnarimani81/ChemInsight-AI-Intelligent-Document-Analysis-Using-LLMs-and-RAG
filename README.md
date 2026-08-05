@@ -10,7 +10,6 @@ An LLM-Powered Scientific Document Intelligence Assistant for Knowledge Retrieva
 
 <p align="center">
   <a href="https://youtu.be/LPH0JbFurS8" target="_blank">
-    <img src="images/streamlit_dashboard.gif"
          width="850"
          alt="ChemInsight AI Streamlit Dashboard Demo">
   </a>
