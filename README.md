@@ -203,7 +203,7 @@ Instead of generating answers only from general model knowledge, ChemInsight AI 
 
 <div align="center">
 
-<img src="Plot/architecture.png" width="850">
+<img src="pic.png" width="850">
 
 </div>
 
