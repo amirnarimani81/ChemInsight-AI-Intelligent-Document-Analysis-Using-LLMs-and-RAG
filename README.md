@@ -7,16 +7,17 @@
 <h2>
 An LLM-Powered Scientific Document Intelligence Assistant for Knowledge Retrieval, Analysis, and AI-Based Reasoning
 </h2>
+
 <p align="center">
-  <a href="[https://youtu.be/LPH0JbFurS8](https://youtu.be/LPH0JbFurS8)" target="_blank">
+  <a href="https://youtu.be/LPH0JbFurS8" target="_blank">
     <img src="images/streamlit_dashboard.gif"
          width="850"
-         alt="ChemInsight AI Streamlit Dashboard Demonstration">
+         alt="ChemInsight AI Streamlit Dashboard Demo">
   </a>
 </p>
 
 <p align="center">
-  ▶ <b>Click the GIF to watch the complete end-to-end project demonstration on YouTube</b>
+  ▶ <b>Click the GIF to watch the complete ChemInsight AI end-to-end RAG workflow demonstration</b>
 </p>
 
 <i>
