@@ -9,7 +9,7 @@ An LLM-Powered Scientific Document Intelligence Assistant for Knowledge Retrieva
 </h2>
 
 <p align="center">
-  <a href="https://youtu.be/i90PSh_6ALE" target="_blank">
+  <a href="[https://youtu.be/i90PSh_6ALE](https://youtu.be/LPH0JbFurS8)" target="_blank">
     <img src="images/streamlit_dashboard.gif"
          width="850"
          alt="Watch the End-to-End Project Demonstration">
