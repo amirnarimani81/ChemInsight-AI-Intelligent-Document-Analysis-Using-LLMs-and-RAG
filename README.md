@@ -10,6 +10,12 @@ An LLM-Powered Scientific Document Intelligence Assistant for Knowledge Retrieva
 
 <p align="center">
   <a href="https://youtu.be/LPH0JbFurS8" target="_blank">
+    <img src="https://img.youtube.com/vi/LPH0JbFurS8/maxresdefault.jpg" width="900" alt="Project Demo">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/LPH0JbFurS8" target="_blank">
     <img src="assets/demo_thumbnail.png" width="900" alt="ChemInsight AI Project Demo">
   </a>
 </p>
